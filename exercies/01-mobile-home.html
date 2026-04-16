@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 01 - BOOM SNACK 10/10</title>
+    <link rel="preload" href="../assets/fonts/SpaceGrotesk-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/01-style.css">
+</head>
+<body data-viewport="mobile">
+    <header class="header">
+        <div class="container header-wrapper">
+            <button class="menu-btn" aria-label="Menu" style="background:none; border:none; outline:none;"><i class="fas fa-bars"></i></button>
+            <div class="logo">BOOM<span>.</span></div>
+            <div class="nav-icons">
+                <button aria-label="Tìm kiếm" style="background:none; border:none; cursor:pointer;"><i class="fas fa-search"></i></button>
+                <button class="cart-box" aria-label="Giỏ hàng">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="count-badge">3</span>
+                </button>
+                <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=100&fm=webp" class="user-avatar" alt="Avatar người dùng">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-glass">
+                <div class="hero-content">
+                    <div class="tag-trending">
+                        <i class="fas fa-bolt"></i> Vibe Giải Khát 2026
+                    </div>
+                    <h1>ĐẬP TAN<br><span class="text-gradient">CƠN KHÁT.</span></h1>
+                    <p>Trải nghiệm hương vị bùng nổ với lá trà tuyển chọn và trái cây tươi 100%. Đảm bảo "dính" ngay từ ngụm đầu tiên!</p>
+                    
+                    <button class="btn-mega action-btn" aria-label="Khuyến mãi giảm 20%">
+                        <div class="fire-effect">
+                            <div class="flame flame-1"></div>
+                            <div class="flame flame-2"></div>
+                            <div class="flame flame-3"></div>
+                        </div>
+                        UỐNG THỬ LIỀN - GIẢM 20%
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <div class="glow-behind"></div>
+                    <div class="img-wrapper">
+                        <div class="promo-sticker">Chỉ Hôm Nay<br><span style="font-size: 1.3rem;">-20%</span></div>
+                        <div class="floating-element elem-1">🍃</div>
+                        <div class="floating-element elem-2">🧊</div>
+                        <div class="floating-element elem-3">💦</div>
+                        
+                        <img src="https://images.pexels.com/photos/1193335/pexels-photo-1193335.jpeg?auto=compress&cs=tinysrgb&w=800&fm=webp" loading="eager" alt="Ly nước ép cam dâu tây mát lạnh">
+                        
+                        <div class="frost-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-title">CHỐT ĐƠN NHIỀU NHẤT</h2>
+        
+        <div class="products-layout">
+            
+            <article class="card">
+                <div class="card-img-wrap">
+                    <span class="badge-ui hot"><i class="fas fa-fire"></i> HOT 🔥</span>
+                    <span class="overlay-icon icon-gem" style="font-size: 1.2rem;">⭐</span>
+                    <img src="https://images.pexels.com/photos/461428/pexels-photo-461428.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" loading="lazy" alt="Trà sữa Oolong trân châu đựng trong ly thủy tinh cao">
+                </div>
+                <div class="card-body">
+                    <div class="card-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        <span class="count-anim" data-target="1245">(0)</span>
+                    </div>
+                    <h3 class="card-title">Trà Sữa Oolong Trân Châu</h3>
+                    <p class="card-desc">Vị trà đậm đà chuẩn vị, kết hợp trân châu đen dai giòn sựt sựt.</p>
+                    <div class="card-footer">
+                        <div class="price">45.000đ</div>
+                        <button class="btn-buy-secondary action-btn" aria-label="Thêm Trà Sữa Oolong vào giỏ"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ</button>
+                    </div>
+                </div>
+            </article>
+            
+            <article class="card featured">
+                <div class="card-img-wrap">
+                    <span class="badge-ui best"><i class="fas fa-crown"></i> BEST SELLER 👑💎</span>
+                    <span class="discount-tag">-20% HÔM NAY</span>
+                    <span class="overlay-icon icon-gem">💎</span>
+                    <span class="overlay-icon icon-sparkle">✨</span>
+
+                    <img src="https://images.pexels.com/photos/6061391/pexels-photo-6061391.jpeg?auto=compress&cs=tinysrgb&w=800&fm=webp" loading="lazy" alt="Bộ nguyên liệu pha chế Matcha Nhật Bản cao cấp">
+                </div>
+                <div class="card-body">
+                    <div class="card-rating" style="font-size: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span>(<span class="count-anim" data-target="5400">0</span> Lượt mua)</span>
+                    </div>
+                    <h3 class="card-title">Trà Sữa Matcha Zen Premium</h3>
+                    <p class="card-desc">Bestseller tháng này. Đỉnh cao trà đạo Nhật Bản kết hợp cùng lớp kem cheese mặn béo ngậy. Tặng kèm topping cho 100 đơn đầu tiên!</p>
+                    <div class="card-footer">
+                        <div class="price">65.000đ</div>
+                        <button class="btn-buy-primary action-btn" aria-label="Mua nhanh Trà Sữa Matcha"><i class="fas fa-bolt"></i> ĐẶT GẤP KẺO HẾT</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img src="https://images.pexels.com/photos/1304540/pexels-photo-1304540.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" loading="lazy" alt="Hai ly nước Detox ép rau củ màu xanh và cam tươi sáng">
+                </div>
+                <div class="card-body">
+                    <div class="card-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        <span class="count-anim" data-target="850">(0)</span>
+                    </div>
+                    <h3 class="card-title">Detox Juice Green</h3>
+                    <p class="card-desc">Thanh lọc cơ thể cùng nước ép nguyên chất không đường, giữ dáng đẹp da.</p>
+                    <div class="card-footer">
+                        <div class="price">55.000đ</div>
+                        <button class="btn-buy-secondary action-btn" aria-label="Thêm Detox vào giỏ"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">BOOM<span>.</span></div>
+            <p class="footer-desc">Năng lượng bùng nổ mỗi ngày. Trạm dừng chân hoàn hảo cho những tín đồ Snack "lạ" và Drinks "chất".</p>
+            <div class="footer-links">
+                <a href="#">Về Chúng Tôi</a>
+                <a href="#">Thực Đơn</a>
+                <a href="#">Ưu Đãi VIP</a>
+                <a href="#">Hệ Thống Cửa Hàng</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 BOOM SNACK Vietnam
+            </div>
+        </div>
+    </footer>
+
+    <div id="success-toast" class="toast-msg">
+        <i class="fas fa-check-circle" style="color: #00E676; font-size: 1.2rem;"></i> Đã thêm vào giỏ hàng thành công!
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const counters = document.querySelectorAll('.count-anim');
+            const animateValue = (obj, start, end, duration) => {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    const currentVal = Math.floor(progress * (end - start) + start);
+                    
+                    if (end >= 1000) obj.innerHTML = (currentVal / 1000).toFixed(1) + 'k';
+                    else obj.innerHTML = currentVal;
+                    
+                    if (progress < 1) window.requestAnimationFrame(step);
+                };
+                window.requestAnimationFrame(step);
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = parseInt(entry.target.getAttribute('data-target'));
+                        animateValue(entry.target, 0, target, 1500);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            counters.forEach(counter => observer.observe(counter));
+
+            const actionBtns = document.querySelectorAll('.action-btn');
+            const toast = document.getElementById('success-toast');
+            
+            actionBtns.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    let ripple = document.createElement('span');
+                    ripple.classList.add('ripple');
+                    let rect = this.getBoundingClientRect();
+                    ripple.style.left = `${e.clientX - rect.left}px`;
+                    ripple.style.top = `${e.clientY - rect.top}px`;
+                    this.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 600);
+
+                    toast.classList.add('show');
+                    setTimeout(() => toast.classList.remove('show'), 3000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

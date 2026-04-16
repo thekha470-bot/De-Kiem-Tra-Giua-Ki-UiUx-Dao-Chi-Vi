@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 03 - Analytics 10/10</title>
+    <link rel="preload" href="../assets/fonts/SpaceGrotesk-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/03-style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-wrapper">
+            <div class="logo">BOOM<span>.</span></div>
+            <i class="fas fa-chart-pie" style="font-size: 1.6rem; color: #FF6B00; cursor: pointer;"></i>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Báo Cáo Doanh Thu</h1>
+        <p class="page-subtitle">Cập nhật số liệu thời gian thực. Nhấn vào thẻ để lọc báo cáo.</p>
+        
+        <section class="metrics-grid">
+            <div class="metric-card metric-card--orange" data-tooltip="Lọc dữ liệu: Đơn hàng hôm nay">
+                <div class="metric-title">
+                    <span>Đơn Hôm Nay</span>
+                    <i class="fas fa-shopping-bag" style="opacity: 0.5; font-size: 1.5rem;"></i>
+                </div>
+                <div class="metric-value counter" data-target="342" aria-live="polite">0</div>
+                <div class="metric-trend"><i class="fas fa-arrow-up"></i> 18% so với hôm qua</div>
+            </div>
+
+            <div class="metric-card metric-card--pink" data-tooltip="Lọc dữ liệu: Doanh thu tuần">
+                <div class="metric-title">
+                    <span>Doanh Thu Tuần</span>
+                    <i class="fas fa-wallet" style="opacity: 0.5; font-size: 1.5rem;"></i>
+                </div>
+                <div class="metric-value counter-money" data-target="45.8" aria-live="polite">0M</div>
+                <div class="metric-trend"><i class="fas fa-arrow-up"></i> 12% so với tuần trước</div>
+            </div>
+
+            <div class="metric-card metric-card--cyan" data-tooltip="Xem biểu đồ Gen Z">
+                <div class="metric-title">
+                    <span>Khách Gen Z</span>
+                    <i class="fas fa-users" style="opacity: 0.5; font-size: 1.5rem;"></i>
+                </div>
+                <div class="metric-value counter-percent" data-target="68" aria-live="polite">0%</div>
+                <div class="metric-trend" style="color: #04202A;"><i class="fas fa-fire"></i> Nhóm khách chủ lực</div>
+            </div>
+        </section>
+
+        <div class="glass-container">
+            <h2 class="section-title">Top Sản Phẩm Chốt Đơn 🔥</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th style="width: 10%;">Hạng</th>
+                        <th style="width: 40%;">Sản Phẩm</th>
+                        <th style="width: 20%;">Lượt Bán</th>
+                        <th style="width: 30%;">Doanh Thu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr tabindex="0" aria-label="Chi tiết Trà sữa Matcha Zen">
+                        <td class="rank-val" style="color: #FF6B00;">#1</td>
+                        <td>
+                            <div class="prod-info">
+                                <img src="https://images.pexels.com/photos/6061391/pexels-photo-6061391.jpeg?auto=compress&cs=tinysrgb&w=100" class="prod-img" alt="Matcha">
+                                Trà Sữa Matcha Zen
+                            </div>
+                        </td>
+                        <td style="font-weight: 700; color: #555;">1,245 ly</td>
+                        <td class="sales-val">
+                            56.025.000đ
+                            <div class="row-actions">
+                                <button class="btn-action btn-view" title="Xem biểu đồ"><i class="fas fa-chart-line"></i></button>
+                                <button class="btn-action" title="Quản lý kho"><i class="fas fa-box"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <tr tabindex="0" aria-label="Chi tiết Detox Juice Green">
+                        <td class="rank-val">#2</td>
+                        <td>
+                            <div class="prod-info">
+                                <img src="https://images.pexels.com/photos/1304540/pexels-photo-1304540.jpeg?auto=compress&cs=tinysrgb&w=100" class="prod-img" alt="Detox">
+                                Detox Juice Green
+                            </div>
+                        </td>
+                        <td style="font-weight: 700; color: #555;">980 chai</td>
+                        <td class="sales-val" style="color: #09090B;">
+                            53.900.000đ
+                            <div class="row-actions">
+                                <button class="btn-action btn-view" title="Xem biểu đồ"><i class="fas fa-chart-line"></i></button>
+                                <button class="btn-action" title="Quản lý kho"><i class="fas fa-box"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr tabindex="0" aria-label="Chi tiết Oolong Trân Châu">
+                        <td class="rank-val">#3</td>
+                        <td>
+                            <div class="prod-info">
+                                <img src="https://images.pexels.com/photos/461428/pexels-photo-461428.jpeg?auto=compress&cs=tinysrgb&w=100" class="prod-img" alt="Oolong">
+                                Trà Sữa Oolong Trân Châu
+                            </div>
+                        </td>
+                        <td style="font-weight: 700; color: #555;">850 ly</td>
+                        <td class="sales-val" style="color: #09090B;">
+                            38.250.000đ
+                            <div class="row-actions">
+                                <button class="btn-action btn-view" title="Xem biểu đồ"><i class="fas fa-chart-line"></i></button>
+                                <button class="btn-action" title="Quản lý kho"><i class="fas fa-box"></i></button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const animateValue = (obj, start, end, duration, format) => {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    const currentVal = (progress * (end - start) + start);
+                    
+                    if(format === 'money') obj.innerHTML = currentVal.toFixed(1) + 'M';
+                    else if(format === 'percent') obj.innerHTML = Math.floor(currentVal) + '%';
+                    else obj.innerHTML = Math.floor(currentVal);
+                    
+                    if (progress < 1) window.requestAnimationFrame(step);
+                };
+                window.requestAnimationFrame(step);
+            };
+
+            // Gọi hiệu ứng cho từng KPI
+            document.querySelectorAll('.counter').forEach(el => animateValue(el, 0, parseInt(el.getAttribute('data-target')), 2000, 'number'));
+            document.querySelectorAll('.counter-money').forEach(el => animateValue(el, 0, parseFloat(el.getAttribute('data-target')), 2000, 'money'));
+            document.querySelectorAll('.counter-percent').forEach(el => animateValue(el, 0, parseInt(el.getAttribute('data-target')), 2000, 'percent'));
+        });
+    </script>
+</body>
+</html>
